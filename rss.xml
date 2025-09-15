@@ -13,7 +13,6 @@
       <description>This is a fantastic description</description>
       <pubDate>Mon, 01 Sep 2025 14:00:00 +0000</pubDate>
       <guid>https://explorelocalnature.com/events/576</guid>
-      <!-- for a featured image: -->
       <media:content url="https://upload.wikimedia.org/wikipedia/commons/9/9a/Gull_portrait_ca_usa.jpg" type="image/jpeg" />
       <!-- enclosure might be used depending on how the images are selected. -->
     </item>
@@ -24,8 +23,18 @@
       <description>Another beautiful description</description>
       <pubDate>Mon, 01 Sep 2025 14:00:00 +0000</pubDate>
       <guid>https://explorelocalnature.com/events/517</guid>
-      <!-- for a featured image: -->
       <media:content url="https://upload.wikimedia.org/wikipedia/commons/4/47/PNG_transparency_demonstration_1.png" type="image/jpeg" />
+      <!-- enclosure might be used depending on how the images are selected. -->
+    </item>
+
+
+      <item>
+      <title>I have this set as title 3</title>
+      <link>https://explorelocalnature.com/events/517</link>
+      <description>Hopefully this should be at the top right?  It's newer.</description>
+      <pubDate>Mon, 02 Sep 2025 14:00:00 +0000</pubDate>
+      <guid>https://explorelocalnature.com/events/517</guid>
+      <media:content url="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=2,background=white,quality=75,width=400,height=400/event-covers/1l/a95bea68-4c45-490c-b454-3a76d6a14e19.png" type="image/jpeg" />
       <!-- enclosure might be used depending on how the images are selected. -->
     </item>
 
