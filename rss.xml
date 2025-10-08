@@ -28,6 +28,8 @@
 
     <item>
       <title>Bycicle</title>
+      <category>Fun</category>
+      <category>Hiking</category>
       <link>https://explorelocalnature.com/events/518</link>
       <description>Hopefully this should be at the top right?  It's newer.</description>
       <pubDate>Tue, 07 Oct 2025 14:00:00 +0000</pubDate>
@@ -38,7 +40,7 @@
 
     <item>
       <title>Top event</title>
-      <category domain="https://explorelocalnature.com/san-mateo-county/events?category=Hiking">Machine Learning</category>
+      <category>Machine Learning</category>
       <link>https://explorelocalnature.com/events/517</link>
       <description>Hopefully this should be at the top right?  It's newer.</description>
       <pubDate>Mon, 08 Oct 2025 10:00:00 +0000</pubDate>
