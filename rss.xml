@@ -5,6 +5,7 @@
     <link>https://explorelocalnature.com/san-mateo-county/events</link>
     <description>Latest events</description>
     <language>en-us</language>
+    <atom:link href="https://jasonstutter.github.io/rss.xml" rel="self" type="application/rss+xml" />
     <!-- image can be below if we want logo here-->
 
     <item>
@@ -28,10 +29,10 @@
 
     <item>
       <title>Bycicle</title>
-      <link>https://explorelocalnature.com/events/517</link>
+      <link>https://explorelocalnature.com/events/518</link>
       <description>Hopefully this should be at the top right?  It's newer.</description>
-      <pubDate>Mon, 07 Oct 2025 14:00:00 +0000</pubDate>
-      <guid>https://explorelocalnature.com/events/517</guid>
+      <pubDate>Tues, 07 Oct 2025 14:00:00 +0000</pubDate>
+      <guid>https://explorelocalnature.com/events/518</guid>
       <media:content url="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=2,background=white,quality=75,width=400,height=400/event-covers/1l/a95bea68-4c45-490c-b454-3a76d6a14e19.png" type="image/jpeg" />
     </item>
 
