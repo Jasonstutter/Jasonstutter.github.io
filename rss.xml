@@ -28,8 +28,7 @@
 
     <item>
       <title>Bycicle</title>
-      <category>Fun</category>
-      <category>Hiking</category>
+      <category>Fun and Hiking</category>  <!--  Only 1 category is permitted per event-->
       <link>https://explorelocalnature.com/events/518</link>
       <description>Hopefully this should be at the top right?  It's newer.</description>
       <pubDate>Tue, 07 Oct 2025 14:00:00 +0000</pubDate>
