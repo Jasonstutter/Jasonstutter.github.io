@@ -30,12 +30,15 @@
 
       <item>
       <title>I have this set as title 3</title>
+      <category>Technology</category>
+      <category domain="https://explorelocalnature.com/san-mateo-county/events?category=Hiking">Machine Learning</category>
       <link>https://explorelocalnature.com/events/517</link>
       <description>Hopefully this should be at the top right?  It's newer.</description>
       <pubDate>Mon, 02 Sep 2025 14:00:00 +0000</pubDate>
       <guid>https://explorelocalnature.com/events/517</guid>
       <media:content url="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=2,background=white,quality=75,width=400,height=400/event-covers/1l/a95bea68-4c45-490c-b454-3a76d6a14e19.png" type="image/jpeg" />
       <!-- enclosure might be used depending on how the images are selected. -->
+      <pubDate>Tue, 16 Sep 2025 00:00:00 GMT</pubDate>
     </item>
 
   </channel>
