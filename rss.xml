@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>New Finds from Explore Local Nature</title>
     <link>https://explorelocalnature.com/san-mateo-county/events</link>
@@ -31,7 +31,7 @@
       <title>Bycicle</title>
       <link>https://explorelocalnature.com/events/518</link>
       <description>Hopefully this should be at the top right?  It's newer.</description>
-      <pubDate>Tues, 07 Oct 2025 14:00:00 +0000</pubDate>
+      <pubDate>Tue, 07 Oct 2025 14:00:00 +0000</pubDate>
       <guid>https://explorelocalnature.com/events/518</guid>
       <media:content url="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=2,background=white,quality=75,width=400,height=400/event-covers/1l/a95bea68-4c45-490c-b454-3a76d6a14e19.png" type="image/jpeg" />
     </item>
